@@ -22,6 +22,7 @@ Our OpenTable clone will have four features, 2 with full CRUD and 2 with partial
 
 ## Reviews
 
+- On restaurant's detail page, you will find reviews from past customers.
 - Users can leave a review on a restaurant and include a numeric rating.
 - Users can edit their review and rating at any point after creating it.
 - Users can delete their review.
