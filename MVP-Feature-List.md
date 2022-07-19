@@ -11,8 +11,9 @@ Our OpenTable clone will have four features, 2 with full CRUD and 2 with partial
 
 ## Reservations
 
+- On each restaurant's page, all available time will be listed.
 - Users can create reservations with dates and times and additional details such as party size.
-- Users can cancel a reservation.
+- Users can edit/cancel a reservation.
 
 ## Reviews
 
