@@ -6,8 +6,21 @@ Our OpenTable clone will have four features, 2 with full CRUD and 2 with partial
 
 ## Restaurants
 
+- Users(?) can create, update and delete restaurants, as well as browse.
+- Restaurants will be readable as a list and as their own detailed pages.
+
 ## Reservations
+
+- Users can create reservations with dates and times and additional details such as party size.
+- Users can cancel a reservation.
 
 ## Reviews
 
+- Users can leave a review on a restaurant and include a numeric rating.
+- Users can edit their review and rating at any point after creating it.
+- Users can delete their review.
+
 ## Favorites
+
+- Users can add restaurants to a list of their favorites.
+- Favorites can be removed at any time by the user.
