@@ -1,4 +1,4 @@
-# Welcome to the OpenTable wiki!
+# Welcome to the OpenTable Project wiki!
 
 Our application is based on [OpenTable](https://www.opentable.com).
 
