@@ -1,1 +1,2 @@
-![OpenTable-Clone](https://user-images.githubusercontent.com/97128550/179799788-9e561d7d-1ef8-4126-8871-a9f00f526ec3.png)
+![OpenTable-Clone (2)](https://user-images.githubusercontent.com/97128550/180044616-a554ac75-1e6e-4517-b37f-49eb4d391d6b.png)
+
