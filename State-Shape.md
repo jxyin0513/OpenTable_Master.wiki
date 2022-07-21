@@ -8,14 +8,13 @@ store = {
                            restaurantData
                            },
               optionalOrderedList: []
-
-              reviews:{
-                      reviewId:{
-                              reviewData
-                              }
-              optionalOrderedList: []
-              }
              },
+    reviews:{
+             restaurantId:{
+                      reviewData
+                      }
+             optionalOrderedList: []
+              },
     favorites: {
               restaurantId:{
                            restaurantData
