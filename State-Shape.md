@@ -2,9 +2,24 @@
 
 ```
 store = {
-    user:{},
+    session:{user},
     restaurants:{
-              reviews:{}
-              },
-    likes: {}
+              restaurantId:{
+                           restaurantData
+                           },
+              optionalOrderedList: []
+
+              reviews:{
+                      reviewId:{
+                              reviewData
+                              }
+              optionalOrderedList: []
+              }
+             },
+    favorites: {
+              restaurantId:{
+                           restaurantData
+                           },
+              optionalOrderedList: []
+             }
 ```
